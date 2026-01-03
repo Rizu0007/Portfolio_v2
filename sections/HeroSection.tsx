@@ -12,7 +12,7 @@ const HeroSection: React.FC = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const q = gsap.utils.selector(sectionRef);
 
-  // Initialize Cal.com embed
+  // Initialize Cal.com 
   useEffect(() => {
     // Cal.com inline embed initialization
     (function (C: any, A: string, L: string) {
